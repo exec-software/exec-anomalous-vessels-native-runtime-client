@@ -14,5 +14,5 @@ bench = false
 
 [dependencies]
 anomalous-abi.workspace = true
-anomalous-editor-contract = { path = "../../crates/anomalous-editor-contract" }
-anomalous-native-runtime = { path = "../../crates/anomalous-native-runtime" }
+anomalous-editor-contract = { path = "../../crates/editor-contract" }
+anomalous-native-runtime = { path = "../../crates/native-runtime" }
